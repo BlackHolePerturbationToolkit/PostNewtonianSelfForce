@@ -8,7 +8,7 @@ KerrInfinity=SeriesData[p, Infinity, {(32*(1 - e^2)^(3/2)*(1 + (7*e^2)/8))/5, 0,
 },
 "References"->{"Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Eccentric-equatorial orbits about a Kerr black hole, arXiv:2611.30437."},
 "ExtraFunctions"->{
-RePsi[n_,m_,a_]:>(PolyGamma[m, 1 + (I  a  n)/Sqrt[1-a^2]] + PolyGamma[m, 1 - (I  a  n)/Sqrt[1-a^2]]),
-ImPsi[n_,m_,a_]:>(PolyGamma[m, 1 + (I  a  n)/Sqrt[1-a^2]] - PolyGamma[m, 1 - (I  a  n)/Sqrt[1-a^2]])/I},
+RePsi[m_,n_,a_]:>(PolyGamma[m, 1 + (I  a  n)/Sqrt[1-a^2]] + PolyGamma[m, 1 - (I  a  n)/Sqrt[1-a^2]]),
+ImPsi[m_,n_,a_]:>(PolyGamma[m, 1 + (I  a  n)/Sqrt[1-a^2]] - PolyGamma[m, 1 - (I  a  n)/Sqrt[1-a^2]])/I},
 "Series"->KerrInfinity|>
 ]
